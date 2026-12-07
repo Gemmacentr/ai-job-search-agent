@@ -17,9 +17,9 @@ An n8n workflow that runs every morning, collects new LinkedIn job posts that ma
 7. **Saves everything** to a `Results` sheet: link, title, company, location, score, required skills, cover letter, improvements. Rows are matched on the job link, so a job seen twice is updated rather than duplicated.
 8. **Sends a summary email** with a link to the sheet.
 
-## Built on and changed
+## What I built on top of the template
 
-This workflow started from the *Job search ultimate workflow* template by **@jugaldb**. My changes:
+This workflow started from a community n8n template. My changes:
 
 - **Multiple searches**: the original read only the first filter row; it now builds one search per row.
 - **Correct LinkedIn filter codes**: all experience levels (Internship → Executive) and work types are mapped, case-insensitive, with several values per cell (e.g. `Hybrid, On-site`). Keywords and locations are URL-encoded.
